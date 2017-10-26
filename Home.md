@@ -6,19 +6,18 @@ Project Name: NearSpace Flight Computer 2017 for HLM1 Capsule
 
 Designed and Built @ ASFM - Humberto Lobo Morales STEM LAB
 
+___
+
 # Credits:
-**Techaer:** 
+<dl>
+  <dt>Techer</dt>
+  <dd>Brad Brandvold</dd>
 
-Brad Brandvold
+  <dt>Students/Designers</dt>
+  <dd>Rodrigo Chousal Cantú</dd>
+  <dd>Laura Garcia</dd>
+  <dd>Alejandro Gonzalez</dd>
 
-**Students _(Electronics Team)_:**
-
-Rodrigo Chousal Cantú
-
-Laura Garcia
-
-Alejandro Gonzalez
-
-**Mentor:** 
-
-Francisco Lobo
+  <dt>Mentors</dt>
+  <dd>Francisco Lobo</dd>
+</dl>
