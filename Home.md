@@ -12,12 +12,10 @@ ___
 <dl>
   <dt>Techer</dt>
   <dd>Brad Brandvold</dd>
-
   <dt>Students/Designers</dt>
   <dd>Rodrigo Chousal Cantú</dd>
   <dd>Laura Garcia</dd>
   <dd>Alejandro Gonzalez</dd>
-
   <dt>Mentors</dt>
   <dd>Francisco Lobo</dd>
 </dl>
