@@ -9,13 +9,12 @@ Designed and Built @ ASFM - Humberto Lobo Morales STEM LAB
 ___
 
 # Credits:
-<dl>
-  <dt>Techer</dt>
-  <dd>Brad Brandvold</dd>
-  <dt>Students/Designers</dt>
-  <dd>Rodrigo Chousal Cantú</dd>
-  <dd>Laura Garcia</dd>
-  <dd>Alejandro Gonzalez</dd>
-  <dt>Mentors</dt>
-  <dd>Francisco Lobo</dd>
+##Teacher:
+- Brad Brandvold
+##Students/Designers:
+- Rodrigo Chousal Cantú
+- Laura Garcia
+- Alejandro Gonzalez
+##Mentors:
+- Francisco Lobo
 </dl>
