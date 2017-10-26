@@ -8,8 +8,11 @@ Designed and Built @ ASFM - Humberto Lobo Morales STEM LAB
 
 
 Credits:
-
+**Techaer:** 
+Brad Brandvold
+**Students _(Electronics Team)_:**
 Rodrigo Chousal Cantú
 Laura Garcia
 Alejandro Gonzalez
-**Techaer:** Brad Brandvold
+**Mentor:** 
+Francisco Lobo
