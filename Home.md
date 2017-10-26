@@ -14,7 +14,9 @@ Brad Brandvold
 **Students _(Electronics Team)_:**
 
 Rodrigo Chousal Cantú
+
 Laura Garcia
+
 Alejandro Gonzalez
 
 **Mentor:** 
