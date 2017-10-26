@@ -16,5 +16,5 @@ ___
 - Laura Garcia 
 - Alejandro Gonzalez
 ## Mentors:
-- Francisco Lobo @kikolobo
+- Francisco Lobo
 </dl>
