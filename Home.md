@@ -13,8 +13,8 @@ ___
 - Brad Brandvold
 ## Students/Designers:
 - Rodrigo Chousal Cantú
-- Laura Garcia
+- Laura Garcia 
 - Alejandro Gonzalez
 ## Mentors:
-- Francisco Lobo
+- Francisco Lobo @kikolobo
 </dl>
